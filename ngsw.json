@@ -1,0 +1,96 @@
+{
+  "configVersion": 1,
+  "timestamp": 1770822243394,
+  "index": "/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/18.700f92728f5fe8e8.js",
+        "/206.f21035214526e1e9.js",
+        "/275.9d6c0a0839824c14.js",
+        "/277.a52d01c4d819f462.js",
+        "/302.47186a01cca89221.js",
+        "/315.c78e4a240704bfff.js",
+        "/417.ee36ce2e5385618d.js",
+        "/426.d92e78d7a4505bb7.js",
+        "/596.175cd6b254baacd6.js",
+        "/761.61ffb025ef902072.js",
+        "/8.7a416171de9688bd.js",
+        "/828.19ec005c61fef6a3.js",
+        "/834.5a91f80ab2f694d6.js",
+        "/902.284a57d879095022.js",
+        "/964.ba4d278d57a55a8a.js",
+        "/969.0033da713dcd16a7.js",
+        "/985.6ec08c9f0c05a63d.js",
+        "/common.79dda44201fc4f70.js",
+        "/index.html",
+        "/main.3a9df27440980a9f.js",
+        "/manifest.webmanifest",
+        "/runtime.afad2211079da391.js",
+        "/styles.844234f88f34da91.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/18.700f92728f5fe8e8.js": "d4ba234760dc6163d03b79bdb13f65164009ddcc",
+    "/206.f21035214526e1e9.js": "895a585bbfe030abe7f9c6c406902fa1fd57c0ed",
+    "/275.9d6c0a0839824c14.js": "df31c8f5388d1ffbfc411e036056df9d0fd377c1",
+    "/277.a52d01c4d819f462.js": "3c100045f1c0275b885e675ef72404994578b9ce",
+    "/302.47186a01cca89221.js": "a8347f11903582bdc3d772b34ac3b9e728aa43f9",
+    "/315.c78e4a240704bfff.js": "346f9be869cc454e827d8550794f553723c98af0",
+    "/417.ee36ce2e5385618d.js": "7247130c8a51c72c895d05d0aad56b9bad2df4ce",
+    "/426.d92e78d7a4505bb7.js": "9ae07bcfd5dd654ca05f7c77c9516b8f1fa5d707",
+    "/596.175cd6b254baacd6.js": "32d97398ea7f53fb75ccfd15a6989170a8cb39f9",
+    "/761.61ffb025ef902072.js": "19347aa4fe2c8a30f271e400c212bcc58a19e0c8",
+    "/8.7a416171de9688bd.js": "8f7148394364bb2a7d9b21e0a7484ec8dd7d6f37",
+    "/828.19ec005c61fef6a3.js": "99a4bd0839cc84958182bb6f8bc3be3400295335",
+    "/834.5a91f80ab2f694d6.js": "76f4943c38a9cb34887fe8966860ba5ada869440",
+    "/902.284a57d879095022.js": "1f428c94575b03844e0e08bd2618b268a1c42f33",
+    "/964.ba4d278d57a55a8a.js": "ef9d71f0d58b039ff5a635e72c0853fb9efaec04",
+    "/969.0033da713dcd16a7.js": "fbba731a8743101c3ee5ef7e041da66dd0e78b9f",
+    "/985.6ec08c9f0c05a63d.js": "b333e9578599e7054b33d1294519f29065774656",
+    "/common.79dda44201fc4f70.js": "6c67ef9aa525b92fe8fbce0e4ad27c550d0776d0",
+    "/index.html": "b963aaccccee59a77cb3bda950cd46dfe5295748",
+    "/main.3a9df27440980a9f.js": "f55b620cb0c369bb86a924511afdf1c93defb32f",
+    "/manifest.webmanifest": "d63e0555bddee2a254f8b6a9ad6687ae7165711d",
+    "/runtime.afad2211079da391.js": "1b6bac45e3edc6e504f21aa757bce9e126fadb52",
+    "/styles.844234f88f34da91.css": "a82ec4cccfc1d22c1dab53e2707a94921db5054e"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
